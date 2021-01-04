@@ -1,5 +1,3 @@
-# CR
-
 ```
 ---
 apiVersion: entando.org/v1
